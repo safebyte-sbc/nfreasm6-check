@@ -1,5 +1,5 @@
-nfreasm6-check
-nfreasm6-check.exe
+/nfreasm6-check
+/nfreasm6-check.exe
 /dist/
 *.pcap
 !nfreasm6/testdata/**/*.pcap

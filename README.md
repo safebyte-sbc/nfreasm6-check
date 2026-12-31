@@ -13,7 +13,7 @@ differently from a fixed one.
 The method, the lab results and the remediation are explained in the write-up:
 [CVE-2026-157642: asking the Linux kernel whether it still misreads IPv6 fragments](https://www.safebyte.io/en/blog/linux-nf-conntrack-ipv6-cve-2026-157642/)
 ([română](https://www.safebyte.io/ro/blog/linux-nf-conntrack-ipv6-cve-2026-157642/)).
-The same check runs in SafeByte's [Atlas](https://www.safebyte.io/en/atlas/) scanner from release 1.2.17.
+The detection is active in [Atlas](https://www.safebyte.io/en/atlas/) 1.2.17.
 
 > **Only test systems you are authorized to test.** The tool takes exactly one
 > address per run, with no ranges, prefixes or lists. That is deliberate.
