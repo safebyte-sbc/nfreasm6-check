@@ -1,0 +1,7 @@
+nfreasm6-check
+Copyright 2026 SafeByte Consulting S.R.L.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It does not include or redistribute Npcap. On Windows, Npcap
+(https://npcap.com/) must be installed separately under its own license.
